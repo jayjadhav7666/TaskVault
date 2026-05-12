@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "119437278092",
+    "project_id": "taskvault-1e7f6",
+    "storage_bucket": "taskvault-1e7f6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:119437278092:android:4b5cb8d03470f6193df4a9",
+        "android_client_info": {
+          "package_name": "com.app.taskvault"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDnA0MUlMIkdVebS9OUwE6z5Y1S1NoN7WM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
